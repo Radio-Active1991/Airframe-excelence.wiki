@@ -1,0 +1,27 @@
+# Sequence Controller
+
+Place **FS Sequence Controller**, select **Open sequence editor**, choose a trigger input and define the **ON** and **OFF** lists. Apply the configuration and save the aircraft.
+
+The trigger uses a threshold and hysteresis. A positive hysteresis avoids rapid ON/OFF changes near the threshold. **Polling interval** controls trigger sampling; 0 samples each physics tick. Sequence delays use the physics clock independently of trigger polling.
+
+Each step writes its target **first**, then waits **Wait s** before the following step. Each list permits up to 128 steps. Immediate changeover or finishing the active sequence determines how a new trigger state interrupts execution.
+
+## Outputs
+
+- Custom aircraft axes.
+- Supported stock commands: trims, landing gear, wheel/parking brakes, airbrake, throttle and flap setting.
+- Per-turbine commands shown by part ID and engine name:
+
+| Command | Value |
+|---|---|
+| Bleed Air | 0 off / 1 on |
+| Air Starter | 0 off / 1 on |
+| Fuel Valve | 0 closed / 1 open |
+| Ignition | 0 off / 1 on |
+| Idle Throttle | 0…1, e.g. 0.5 for 50% |
+
+Idle Throttle changes the native idle setting, not the normal throttle axis or flight-window limiter. Turbine commands target supported native turbine components, not arbitrary rocket or piston-engine switches.
+
+A later command to the same target replaces the earlier held value. Put explicit return commands in the OFF list. Disabling the controller stops writing; it does not automatically restore earlier discrete engine states.
+
+Mirrored engines are independent targets. Select both explicitly if both should change. After changing/removing an engine, reselect missing targets, apply and save. A sequence uses timed waits; it does not automatically verify a successful engine start or a required spool RPM.

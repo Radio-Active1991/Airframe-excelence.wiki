@@ -1,0 +1,31 @@
+# Parts catalog
+
+The package contains **21 placeable parts**. Some names retain their older prefix for aircraft compatibility.
+
+| In-game name / folder | Purpose |
+|---|---|
+| FS Stability Assist | Hover, attitude, altitude, heading and forward-flight control |
+| FS Sequence Controller | Ordered ON/OFF command sequences |
+| FS Logic Processor | Graphical logic, math and PID controller |
+| Bleed Thruster Rectangular / BT Rectangular | Fixed compressed-air jet |
+| Bleed Thruster Round Small / BT Round Small | Small round compressed-air jet |
+| Bleed Thruster Round Large / BT Round Large | Large round compressed-air jet |
+| Bleed Thruster Av-8 Style Front / BT Harrier Front | Swiveling compressed-air nozzle |
+| FS Bleed Motor | Compressed-air shaft motor |
+| FS Hydraulic Motor | Hydraulic shaft motor |
+| FS CVT Gearbox | Continuously variable gearing |
+| Motor Gearbox / FS Motor Gearbox | Two motor shafts coupled through ratio and clutch; no consumer output |
+| Fuel Links Pump | Shaft-driven fuel transfer |
+| Fuel Links Valve | Controlled fuel-system connection |
+| FS Editable Tank 16 | Editable stock-derived tank |
+| FS Editable Tank 32 | Higher-resolution editable tank |
+| FS Editable Tank 64 | Higher-resolution editable tank |
+| FS Spring Bearing | Spring/damper rotary joint |
+| FS Spring Damper | Linear spring and damper |
+| FS Linear Servo | Powered linear joint |
+| FS Liquid Rocket | Configurable liquid rocket; four visual designs |
+| FS RCS Thruster | Small liquid-fuel reaction-control thruster |
+
+Editable tanks appear under **FUS**. Spring Bearing, Spring Damper and Linear Servo appear under **JOINT**. Use the normal part catalog for the other devices.
+
+Additional turbine nozzles, procedural wing devices and piston-engine layouts are choices in the corresponding **stock part editors**, not extra placeable folders. See [Engines and Nozzles](Engines-and-Nozzles) and [Wing Devices](Wing-Devices).
