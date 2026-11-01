@@ -6,6 +6,15 @@ The trigger uses a threshold and hysteresis. A positive hysteresis avoids rapid 
 
 Each step writes its target **first**, then waits **Wait s** before the following step. Each list permits up to 128 steps. Immediate changeover or finishing the active sequence determines how a new trigger state interrupts execution.
 
+## Hold or release after completion
+
+The independent **Hold ON outputs after completion** and **Hold OFF outputs after completion** checkboxes both default to enabled for existing aircraft.
+
+- **Checked:** keep reasserting the sequence's last commands.
+- **Unchecked:** hold intermediate commands during execution/waits, then release all sequence output ownership after the final wait. The pilot or another controller can change the axes afterwards.
+
+A zero-wait final command still executes once. Release leaves its last value in place; it does not reset the axis, undo an engine switch or restore an earlier gear. Status shows **HOLD** or **RELEASED**. A trigger held high does not repeatedly retrigger a completed sequence.
+
 ## Outputs
 
 - Custom aircraft axes.

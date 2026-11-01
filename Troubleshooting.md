@@ -35,6 +35,20 @@ flowchart TD
 
 For strong oscillation, pause while the state is still useful for diagnosis. Record actual thrust, requested lift, supply flow, selected mode, output saturation and activation state.
 
+## Collective does not change hover height
+
+Check **Hold altitude**, **Vertical control input**, and **Lift pilot / neutral**. A jet can use Collective input and Throttle output. Force hover already controls the selected devices directly; the output label does not mean propellers were selected.
+
+Set Collective near 50%, re-arm, and allow nozzle preparation plus delay to finish. Test above/below the captured neutral and outside its deadzone. An endpoint captured as neutral leaves no travel in one direction. Version 0.11.10 corrects the assistant's native Collective read.
+
+## Waiting for activation
+
+For **WAITING FOR HOVER NOZZLES**, check hover targets, actual direction, native input range/speed and matching rows for custom swivel outputs. For **ACTIVATION DELAY**, keep the nozzles settled for the chosen duration while simulation runs. Targets and neutral are captured afterwards. Delay 0 preserves immediate engagement.
+
+## An axis stays locked after a sequence
+
+Disable **Hold ON outputs after completion** and/or **Hold OFF outputs after completion** as appropriate. The last command and final wait still complete before ownership is released. Check whether another controller holds the same axis. A transition-completion action writes once; it does not automatically reset its value.
+
 ## Transition stops below 100%
 
 Check forward **airspeed**, measured wing support, actual nozzle position/rate and the status message. **AUTHORITY OR AIR LIMITED** means a physical/input limit is active; raising transition speed alone may not solve it. Normal flight-surface authority is blended separately from lift-limited nozzle rotation. Direct legacy forward-flight mode bypasses the new transition.
@@ -47,7 +61,7 @@ Use one writer for each custom output axis. Stability Assist can reserve propuls
 
 Motor Gearbox has no consumer output. Check its two motor connections, clutch convention and ratio. For CVT RPM control, verify whether **Govern input RPM** is checked.
 
-If a piston layout still shows a detached flywheel or case gap, confirm **0.11.9** in the log, reload the aircraft and reselect the custom layout once. Report the layout, cylinder type, row count, bore/stroke, flywheel radius and mirror state.
+If a piston case disappears after a test drive or remains missing on a newly created engine, confirm **0.11.10** in the startup log and that only one combined DLL is loaded. Restart with the update before checking the layout. Report the layout, cylinder type, row count, bore/stroke, flywheel radius and mirror state.
 
 ## A useful bug report
 

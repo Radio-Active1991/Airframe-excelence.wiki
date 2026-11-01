@@ -42,3 +42,9 @@ Measured wing lift reduces required vertical propulsion; downforce increases it.
 **After transition → Forward flight assist** keeps the configured forward-flight regulation. **Manual handover** releases feedback control and retains the learned trim. The reached nozzle position can remain held until the pilot moves its original input, preventing an unchanged hover input from immediately swiveling it back. Disabling activation releases this hold too.
 
 For **AUTHORITY OR AIR LIMITED** or a transition that stalls, see [Troubleshooting](Troubleshooting).
+
+## One-time completion action
+
+Select **On completion (once)** and set **Completion axis value (once)**. The custom axis is written once per completed transition, including Manual handover, then released. Use it to trigger a sequencer or command covers without locking the axis. A later transition can send another action.
+
+This is a one-time write, not an automatically reset pulse. The value remains until another input/controller changes it. A threshold-triggered sequencer needs its trigger returned below threshold before another ON edge can fire. Use a separate axis from held Lift and Swivel outputs and use the sequencer's release options where needed. **Last completion** reports the result or a conflict.

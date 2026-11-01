@@ -18,6 +18,8 @@ Additional nozzles are selected through the stock turbine/nozzle editor. Configu
 
 Chamber pressure, temperature, throat area, exit area and efficiency determine calculated thrust and flow. The engines consume the selected stock fuel and operate without atmospheric oxygen, including vacuum. **Oxidizer is assumed unlimited** in this model; it is not a separate oxidizer-tank simulation. Water does not produce rocket thrust.
 
+**Unlimited Fuel** is honored by rockets and liquid-fuel RCS. A compatible connected/open fuel system is still required, but fuel is not drained while the cheat is active. Switching it off resumes normal consumption.
+
 The editor shows calculated sea-level/vacuum thrust. Real delivered thrust is limited by fuel availability and commands. Fixed metal texture can be disabled for the normal paint groups.
 
 ## Procedural piston engines
@@ -27,3 +29,5 @@ The stock **Rows** control extends to **12**. The Arrangement menu includes stoc
 Boxer uses opposing horizontal pairs of stock radial cylinders. Aligned radial removes row staggering. Both use compact row spacing and fit the flywheel to the actual rear case plane. Cylinder count, bore/stroke and the native engine solver remain authoritative; there is no separate boxer crankshaft/firing-order simulation.
 
 Save/load, duplication and mirrored parts retain the selected layout. Existing part/resource paths remain compatible with Flyout Systems aircraft.
+
+Version 0.11.10 repairs piston-case mesh loss that could appear during a test drive and persist after returning to the editor, even on newly created engines. Case recovery retains normal stock engine solving.

@@ -12,3 +12,7 @@ Use the source archive with the **same version** as the DLL you downloaded. The 
 The source build requires your own compatible Flyout installation and generated IL2CPP wrapper assemblies. The release does not redistribute Flyout, MelonLoader, native stock meshes or game DLLs. Those components remain under their respective owners' terms.
 
 Created by **Radio-Active1991**. Original mod assets and system code are supplied with this project; stock-derived procedural engine/tank features use resources from the user's installed game at runtime.
+
+## Development acknowledgement
+
+Created by **Radio-Active1991**, with development, debugging and documentation assistance from **OpenAI ChatGPT / Codex**. The project owner supplies design direction and in-game testing.

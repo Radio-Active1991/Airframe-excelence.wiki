@@ -28,6 +28,14 @@ Each box permits **15 processing gates**, plus **64 input nodes** and **3 output
 
 Boolean true means above **Boolean threshold**, normally 0.5. Results are 0/1. An unwired PID Enable defaults to 1 and Reset to 0.
 
+## Direct flight-control outputs
+
+Output nodes can select **Pitch, Roll, Yaw, Pitch Trim, Roll Trim, Yaw Trim and Throttle**. Attitude/trim values use **-1 to 1**; Throttle uses **0 to 1**. These nodes count toward the same three-output limit. Read-only telemetry remains input-only.
+
+These are scoped overrides while the processor is enabled and its signal is valid. Disabling it, invalidating the affected input or detaching the box releases the output. Raw pilot stick input and saved mixes are preserved; underlying manual trim/throttle changes are retained for release.
+
+Lower part ID wins shared native flight-axis conflicts among Logic, Sequence and Stability Assist. Force hover's selected actuator ownership is separate: avoid driving those same inputs from a graph.
+
 ## Read and control propulsion
 
 Choose device signals for turbine thrust/spool/shaft power/bleed data, electric or piston motor RPM/torque/power, bleed-nozzle flow/thrust, rockets/RCS and available propeller/rotor data. Read-only measurements are inputs only. Units appear in the selection: do not feed kN and N into the same PID without conversion.
@@ -42,6 +50,6 @@ Supported outputs include existing throttle/vector/collective inputs, bleed-air 
 
 Direct combinational cycles are rejected. Use Delay for feedback. Only graph branches needed by outputs are evaluated. Invalid/missing signals disable the affected output; independent valid branches can continue.
 
-Give each custom output axis one writer. Lower controller part ID wins conflicting Logic/Sequence outputs. Stability Assist has priority on propulsion inputs it has taken over. Disabling a writer releases continuous input takeover; discrete commands such as gear or ignition can retain their last commanded state.
+Give each custom output axis one writer. Lower controller part ID wins conflicting shared Logic/Sequence/Stability native outputs. Stability Assist has priority on propulsion inputs it has taken over. Disabling a writer releases continuous input takeover; discrete commands such as gear or ignition can retain their last commanded state.
 
 Example: Input → Map → Output `Nozzle swivel`, then connect that custom axis to the nozzle's normal swivel input. Example: requested RPM and measured motor RPM → PID → native motor control, with appropriate units and output limits.
