@@ -61,7 +61,21 @@ Use one writer for each custom output axis. Stability Assist can reserve propuls
 
 Motor Gearbox has no consumer output. Check its two motor connections, clutch convention and ratio. For CVT RPM control, verify whether **Govern input RPM** is checked.
 
-If a piston case disappears after a test drive or remains missing on a newly created engine, confirm **0.11.10** in the startup log and that only one combined DLL is loaded. Restart with the update before checking the layout. Report the layout, cylinder type, row count, bore/stroke, flywheel radius and mirror state.
+If a piston case disappears after a test drive or remains missing on a newly created engine, confirm **0.11.11** in the startup log and that only one combined DLL is loaded. Restart with the update before checking the layout. Report the layout, cylinder type, row count, bore/stroke, flywheel radius and mirror state.
+
+## Smoothing output does not move
+
+Check the processor is enabled, simulation is running, the graph was applied/saved, Target is valid and the output is assigned. **Maximum change 0** deliberately holds **Initial output**. Very low rates move slowly in the signal's own units; an RPM target needs a different rate from a 0–1 throttle command. Reset/re-enable and recovery from invalid input restart at Initial output. Also check other axis owners and the device's own rate limits.
+
+## Equation cannot apply or releases an output
+
+Read the syntax message in the selected node's properties. Use decimal points, commas between function arguments and supported names/functions; use Compare/Select for conditions. Check for division by zero, invalid roots/logarithms and overflow in the connected values. Such arithmetic invalidates the affected branch; it does not need to stop unrelated healthy outputs. A referenced missing sensor is invalid, while an unwired port uses its local value. Graphs using Equation/Smoothing require 0.11.11 or newer. See [formula reference](Logic-Processor).
+
+## Suspension is stiff, bouncing or bending
+
+Check the actual moving side, spring enabled state, rest position and available stroke/stops. A stop or bypassing rigid connection can prevent movement. Too much damping can make suspension appear locked; too much stiffness allows little deflection. Increase damping in small steps only when it needs to settle oscillation. Check force/torque saturation if it bottoms out.
+
+Version 0.11.11 corrects asymmetric Spring Bearing stop signs and exposes larger damping ranges. It also offers a real **Mass multiplier**: inspect the masses on both sides if a lightly loaded carrier deflects under a heavy assembly. Increasing it adds vehicle weight and is not a universal cure. Save and relaunch after mass changes. See [Joints and Servos](Joints-and-Servos) for units and a tuning sequence.
 
 ## A useful bug report
 

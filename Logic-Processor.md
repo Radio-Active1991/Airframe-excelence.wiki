@@ -23,10 +23,55 @@ Each box permits **15 processing gates**, plus **64 input nodes** and **3 output
 | AND, OR, XOR, XNOR, NOT, NAND, NOR | Boolean logic; XNOR is true when both boolean states match |
 | Select / Clamp / Map | Choose a value, limit it, or map a bounded range |
 | PID | Setpoint/measurement control, enable/reset, output limits, filtered derivative and anti-windup |
+| Smoothing | Maximum signal change in units/second; configurable initial output |
+| Equation | Editable four-input formula, functions and simulation-time variables |
 | Delay | Previous evaluation's value; explicit feedback break |
 | Timer / Toggle / Latch | On-delay, rising-edge toggle and set/reset memory |
 
 Boolean true means above **Boolean threshold**, normally 0.5. Results are 0/1. An unwired PID Enable defaults to 1 and Reset to 0.
+
+## Smoothing: limit how quickly a command changes
+
+Connect the desired value to **Target**, then set **Maximum change: units / second** and **Initial output**. For example, rate **2** changes a 0–1 command from 0 to 1 in **0.5 seconds**. Both rising and falling changes use the same limit, without overshoot.
+
+This is a rate limiter. Its units follow the signal: a throttle command might use 0–1 units, while an RPM target uses RPM/second. It uses the actual evaluation interval, so the selected units/second remain consistent when Update Hz changes. The output still advances in discrete evaluation steps.
+
+- Rate **0** holds the initial output.
+- Resetting or disabling/re-enabling the graph restarts at **Initial output**. Recovery after an invalid input also restarts from that value.
+- Choose an initial value suitable for the controlled device; reactivation does not resume the previous smoothed output.
+
+Example: Input `Requested nozzle position` → Smoothing (rate 0.5, initial 0) → Output `Nozzle swivel`. Also check the nozzle's own range and movement speed; Smoothing cannot make an actuator respond faster than its physical limits.
+
+## Equation: enter a formula
+
+Connect up to four signals to **A, B, C, D** and enter the formula in the selected node's properties. Unwired ports use their local numeric values.
+
+| Formula | Use |
+|---|---|
+| `clamp(a + b * 0.5, -1, 1)` | Combine two commands and limit the result |
+| `sqrt(a*a + b*b)` | Magnitude of two components |
+| `sin(2*pi*t)` | A one-cycle-per-second test signal |
+| `a * 0.001` | Convert an input from N to kN |
+
+Use a decimal point and commas between function arguments. Trigonometric angles are in **radians**. Names are case-insensitive.
+
+| Element | Supported syntax |
+|---|---|
+| Inputs | `a`, `b`, `c`, `d`; aliases `x`, `y`, `z`, `w` |
+| Constants | `pi`, `e` |
+| Simulation time | `t`: elapsed graph time, starting at zero; `dt`: current evaluation interval in seconds |
+| Operators | `+ - * / % ^`, unary `+`/`-`, parentheses |
+| Single-argument functions | `abs sqrt sin cos tan asin acos atan exp log ln log10 floor ceil round sign` |
+| Two-argument functions | `min(a,b) max(a,b) pow(a,b) atan2(y,x)` |
+| Three-argument functions | `clamp(value,min,max) lerp(a,b,t)` |
+
+`log` and `ln` use the natural logarithm. Powers associate right-to-left: `2^3^2` is `2^(3^2)`; `-2^2` is `-(2^2)`. `round` uses midpoint-to-even rounding. Use Compare and Select gates for conditions; Equation does not execute arbitrary scripts. Graph reset/re-enable resets `t`.
+
+Syntax errors appear in the properties panel and prevent **Apply graph**. Division by zero, invalid roots/logarithms and other non-finite arithmetic invalidate that branch and release its affected output. Independent valid outputs can continue. Only referenced formula inputs are dependencies; an unused port does not need a valid external sensor.
+
+Formulas are limited to **512 characters**, **128 compiled instructions** and **32 nested expression levels**. Compilation happens on load/apply; the physics loop evaluates a bounded instruction plan without parsing text or generating code. Constant formulas are calculated once.
+
+Smoothing and Equation each count as **one processing gate**. The 15/64/3 limits are unchanged. Older saved graphs retain their IDs and defaults. A graph using either new gate requires **0.11.11 or newer**. Remember to **Apply graph and save the aircraft** after editing.
 
 ## Direct flight-control outputs
 

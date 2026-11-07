@@ -6,7 +6,7 @@ The package contains **21 placeable parts**. Some names retain their older prefi
 |---|---|
 | FS Stability Assist | Hover, attitude, altitude, heading and forward-flight control |
 | FS Sequence Controller | Ordered ON/OFF command sequences |
-| FS Logic Processor | Graphical logic, math and PID controller |
+| FS Logic Processor | Graphical logic, math, PID, Smoothing and Equation formulas |
 | Bleed Thruster Rectangular / BT Rectangular | Fixed compressed-air jet |
 | Bleed Thruster Round Small / BT Round Small | Small round compressed-air jet |
 | Bleed Thruster Round Large / BT Round Large | Large round compressed-air jet |

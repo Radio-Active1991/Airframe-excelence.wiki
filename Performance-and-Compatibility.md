@@ -10,6 +10,18 @@ Keep only one version of the combined DLL installed. Stock input mirror controls
 
 Back up important aircraft before testing updates. Resource paths and saved settings from Flyout Systems are intentionally retained. `FlyoutSystems` inside a texture path or an `FS` part name is a compatibility identifier, not evidence that the old DLL should stay installed.
 
+## Changes in 0.11.11
+
+- Compile used-input masks once and reuse the validated graph during Apply. Unreferenced Equation inputs do not trigger sensor reads. Formula text is compiled outside the evaluation loop.
+- Reuse mechanical-joint and turbine-nozzle snapshots until membership changes, including safe iteration when callbacks add/remove an entry.
+- Cache logic editor node lookups, gate lists and labels; recheck formula syntax when its text changes.
+- Refresh mechanical, bleed-nozzle, rocket and motor/CVT information text at **10 Hz** with an immediate first display. Existing motor/CVT command synchronization remains each frame; physics, forces and actuator/animation timing are unchanged.
+- Avoid native time queries for empty Sequence/Logic info-window lists and skip idle Logic lifecycle work when no processor or flight cleanup is pending.
+
+The author confirmed the tested features in-game. **10,784 assertions** passed across logic, formula/smoothing/cache, native-axis and device boundary suites. One maximum mixed graph completed **100,000 evaluations in about 48 ms**, allocating **zero managed bytes** in that evaluation loop. Cached snapshot reads also allocated zero bytes after warm-up. These checks exclude game graphics and native simulation; they do not mean the entire mod has zero allocations or imply a particular FPS gain.
+
+The built release passed **85 native-hook checks** and an audit of **6,155 reachable Unity wrapper calls**, with no unavailable paths. No new FPS/1% low comparison is available for 0.11.11.
+
 ## Changes in 0.11.10
 
 The force allocator computes each device wrench column once per fit. Propulsion sensors are sampled once per control step; redundant body/outlet queries are reduced. Empty Logic/Sequence registries return before native flight queries. Stable flight wings reuse preparation and their registry view, while native lifecycle changes still invalidate them. Painting/material synchronization remains active.
