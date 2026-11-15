@@ -9,7 +9,7 @@
 ## Install the release package
 
 1. Close Flyout.
-2. Download **Airframe-Excelence-0.11.11.zip** from the [release page](https://github.com/Radio-Active1991/Airframe-excelence/releases).
+2. Download **Airframe-Excelence-X.XX.XX.zip** from the [release page](https://github.com/Radio-Active1991/Airframe-excelence/releases).
 3. Copy the contents of the package's **Mods** folder into the game's **Mods** folder, next to the MelonLoader installation.
 4. Copy the 21 folders inside the package's **Parts** folder into your Flyout mod-parts directory. The usual location is:
 
