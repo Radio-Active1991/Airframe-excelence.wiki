@@ -10,6 +10,30 @@ Keep only one version of the combined DLL installed. Stock input mirror controls
 
 Back up important aircraft before testing updates. Resource paths and saved settings from Flyout Systems are intentionally retained. `FlyoutSystems` inside a texture path or an `FS` part name is a compatibility identifier, not evidence that the old DLL should stay installed.
 
+## Changes in 0.11.12
+
+| Area | Avoidable work | Change |
+|---|---|---|
+| Closed custom editors | Repeated Unity blocker/null/activation calls after a window had been opened | Logic, Sequence and Propulsion editors return before native calls when closed; the blocker changes activation only on an open/close transition |
+| Gun start delay | Default-zero guns registered a live delay state; callbacks checked native object state before ownership | Register positive delays only; managed lookup rejects unrelated solvers before Unity calls |
+| Muzzle callbacks | Single/untracked guns performed native validity checks on entry/cleanup | Managed count/lookup/activity guards precede native work; twin/Gatling behavior remains unchanged |
+| Magazine consumption | Every stock magazine resolved a native Part while any box was registered | Module-pointer registry identifies owned boxes first; native GetAmmo and sentinel behavior are preserved; replacement/destruction updates the registry |
+| CVT energy correction | New List, HashSet, array/frame and LINQ work per native gear solve | Reuse per-device frame storage, refill it from live connections each solve, and sum the same energies directly |
+| Rocket fuel/nozzle work from the accepted test series | Repeated fuel-supply buffers and static nozzle geometry calculations | Reuse buffers and cached design geometry; priority, fuel changes and native launch scope remain checked |
+
+The new production CVT frame passed **30,004 checks** over **10,000 changing topologies**, duplicates, null/disconnected/destroyed shafts and before/after solver speeds. Energy values matched the reference exactly. A separate **10,000 warm-iteration** collection comparison allocated **24,240,000 managed bytes** in the reference collection path and **0** in reused production storage. Native wrappers, game physics and graphics were excluded. Capacity growth on first use or a larger topology can still allocate.
+
+The compiled release also verifies that closed editors return before Unity calls, untracked weapon/magazine callbacks return before native ownership queries, and the CVT frame still reads live connections each step. Existing force allocation, cached registry snapshots, compiled logic/formula dependencies and throttled information-text refresh remain in use. Native binding and regression reports are generated under Verification during the release check.
+
+## Practical limits
+
+There is **no new in-game FPS or 1% low measurement for 0.11.12**. The author confirmed the preceding test-series features in-game; the final additional optimizations were checked offline and against installed native metadata. Earlier reports of 17 → 41 FPS 1% lows belong to the 0.11.10 Test Vtol comparison and must not be attributed to these new edits.
+
+The whole mod does not have zero allocations. Native wrappers, scene changes, graph compilation, diagnostics, UI text and asset rebuilding can allocate. More controllers, missiles, projectiles, particles, physics joints or very high fire rates still add work. Force/sensor freshness, live shaft topology, native callbacks, paint repair and actuator updates were retained rather than reduced to obtain a synthetic score.
+
+For a useful game comparison, use the same warmed-up aircraft, camera/FOV, location, assist state, other mods and foreground simulation. Avoid comparing paused/background samples with an active foreground run. Whole-process counters alone cannot assign all cost to one mod.
+
+
 ## Changes in 0.11.11
 
 - Compile used-input masks once and reuse the validated graph during Apply. Unreferenced Equation inputs do not trigger sensor reads. Formula text is compiled outside the evaluation loop.

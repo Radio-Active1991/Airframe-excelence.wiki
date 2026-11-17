@@ -2,9 +2,11 @@
 
 ## Bleed-air jets
 
-The four bleed-thruster parts consume real compressed air. Connect them to a working stock air system and enable bleed extraction on the supplying turbine. **Bleed flow** commands the individual nozzle; it does not generate air.
+The four bleed-thruster parts consume real compressed air. Connect them to stock **air system 0** and enable bleed extraction on the supplying turbine. **Bleed flow** commands the individual nozzle; it does not generate air.
 
 Check enabled state, flow limit, gain, supply pressure/temperature and actual arriving mass flow in the flight info. Available thrust depends on the supplier's operating state and the shared demand. A higher theoretical nozzle limit cannot compensate for an empty supply.
+
+All four custom bleed nozzles and the bleed motor/compressor use **air system 0**. The Air System selector has been removed. Older saved choices are ignored; native axis mixes and unrelated fuel/electrical selectors remain available.
 
 The AV8-style front nozzle swivels on its native 0–100 input. Mounted orientation matters: sideways bearings and rotated outlets need matching inputs and virtual design directions in the Stability Assist tuning helper.
 
@@ -21,6 +23,32 @@ Chamber pressure, temperature, throat area, exit area and efficiency determine c
 **Unlimited Fuel** is honored by rockets and liquid-fuel RCS. A compatible connected/open fuel system is still required, but fuel is not drained while the cheat is active. Switching it off resumes normal consumption.
 
 The editor shows calculated sea-level/vacuum thrust. Real delivered thrust is limited by fuel availability and commands. Fixed metal texture can be disabled for the normal paint groups.
+
+### Fuel energy and efficiency
+
+Liquid rocket / single-RCS effective exhaust velocity and Isp scale with **sqrt(specific energy / 43 MJ/kg)** for high-energy stock fuels. At a fixed nozzle/chamber operating point, higher effective Isp lowers the fuel mass flow needed for the same thrust. Stock fuel density also affects tank mass. The editor preview uses the selected eligible fuel; Auto follows compatible open-tank priority and does not blend different fuels within one burn step.
+
+The stock Nuclear Propulsion value of 88,000 MJ/kg produces a factor of about **45.24** relative to 43 MJ/kg. This is an effective game-fuel approximation with unlimited oxidizer. It does not simulate a nuclear reactor, separate oxidizer, mixture chemistry or real combined propellant Isp. Chamber-temperature limits remain separate from this effective energy factor.
+
+### Liquid rockets under Missile Cores
+
+Attach the rocket and its fuel tank under the intended **Missile Core**, configure fuel system/type and ignition/fuel valve, then check the native missile stage and guidance settings. Launch binding scopes fuel to that missile; fuel from the carrier or another missile is not a substitute. Native launch/stage/throttle/guidance and the normal force/mass phase remain in use.
+
+Assembled native missile exposure is retained instead of being overwritten by the standalone engine envelope. Rocket drag receives an additional **0.80 multiplier**; this is not a 20% reduction of the entire missile's drag. Fuel exhaustion does not switch to a different drag model.
+
+### AE Missile RCS ring
+
+Place **AE Missile RCS** under the missile's core, at the nose or tail. Its 12 shallow ports generate balanced pitch/yaw/roll couples; moving the ring between nose and tail does not require a front/rear polarity inversion. Whole-part orientation still matters. Short gas effects follow the actual delivered jets.
+
+| Fuel supply | Behavior |
+|---|---|
+| Internal tank only | Use only the ring's configured reserve/fill |
+| Missile tank only | Use compatible open tanks on this missile |
+| Missile tank first, then internal | Draw external missile fuel first, then cover the remainder from the ring |
+
+Set start stage, per-nozzle thrust, guidance gain/deadzone and enabled axes. Axis inversion is available for diagnosing guidance polarity. The flight window shows supply, internal reserve, total nozzle force, flow and external/internal consumption. A larger gain cannot compensate for exhausted fuel or insufficient authority.
+
+The ring uses its own explicitly configured **Specific impulse s** for both supplies; it does **not** automatically receive the liquid engine's fuel-energy Isp bonus. Oxidizer is unlimited. Its additional drag multiplier is **0.35**; the older **FS RCS Thruster** is a separate part and does not inherit that multiplier.
 
 ## Procedural piston engines
 

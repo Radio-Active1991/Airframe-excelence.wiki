@@ -11,11 +11,11 @@
 1. Close Flyout.
 2. Download **Airframe-Excelence-X.XX.XX.zip** from the [release page](https://github.com/Radio-Active1991/Airframe-excelence/releases).
 3. Copy the contents of the package's **Mods** folder into the game's **Mods** folder, next to the MelonLoader installation.
-4. Copy the 21 folders inside the package's **Parts** folder into your Flyout mod-parts directory. The usual location is:
+4. Copy the 23 folders inside the package's **Parts** folder into your Flyout mod-parts directory. The usual location is:
 
    `%USERPROFILE%\AppData\LocalLow\Stonext Games\Flyout\Mods\Parts`
 
-5. Start Flyout and check the log for **Airframe Excelence 0.11.11**.
+5. Start Flyout and check the log for **Airframe Excelence 0.11.12**.
 
 Do not copy the package's `Parts` directory into the game's `Mods` directory. The DLL/textures and the part folders have different destinations.
 

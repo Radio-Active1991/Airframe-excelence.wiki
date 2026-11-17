@@ -82,3 +82,18 @@ Version 0.11.11 corrects asymmetric Spring Bearing stop signs and exposes larger
 Include the mod and Flyout versions, reproduction steps, expected/actual behavior, exact settings/part type, other loaded mods, a screenshot and the relevant section of `MelonLoader/Latest.log`. Attach an aircraft file if you are comfortable sharing it. Do not include passwords, account tokens or unrelated private logs.
 
 Open an [issue](https://github.com/Radio-Active1991/Airframe-excelence/issues) rather than relying on screenshots without the settings that produced them.
+
+## Missiles, fuel and magazines
+
+| Symptom | Check |
+|---|---|
+| Liquid rocket does not start after launch | Core ownership, launch stage, throttle, ignition/fuel valve, matching fuel and an open tank on that missile |
+| Rocket still loses speed after burnout | Normal air drag remains; compare engine drag arrows separately from the body/fins and check mounting/exposure |
+| High-energy fuel does not improve ring endurance | Missile RCS uses the explicitly set Isp; automatic fuel-energy scaling belongs to the liquid-engine model |
+| RCS is inactive or consumes continuously | Start stage, enable/axis toggles, supply, guidance commands, gain and deadzone; inspect delivered flow |
+| Next missile core ID reads -1 | No available missile in the selected native weapon group; the value is input-only |
+| Box Magazine is empty or not detected | Install part assets, match caliber, connect using normal stock ammo setup, check Fill and the other mod's native magazine support |
+| Gun waits before firing | Fire start delay, native Gatling spool-up and trigger continuity; release cancels a pending delay |
+| Bleed nozzle has no supply after updating | Custom bleed devices now use air system 0; check the turbine's extraction and routing to that system |
+
+See [Weapons and Magazines](Weapons-and-Magazines) for limits, counter compatibility and firing-position behavior.

@@ -1,6 +1,6 @@
 # Parts catalog
 
-The package contains **21 placeable parts**. Some names retain their older prefix for aircraft compatibility.
+The package contains **23 placeable parts**. Some names retain their older prefix for aircraft compatibility.
 
 | In-game name / folder | Purpose |
 |---|---|
@@ -25,7 +25,11 @@ The package contains **21 placeable parts**. Some names retain their older prefi
 | FS Linear Servo | Powered linear joint |
 | FS Liquid Rocket | Configurable liquid rocket; four visual designs |
 | FS RCS Thruster | Small liquid-fuel reaction-control thruster |
+| AE Missile RCS | Round guided-missile RCS ring with selectable fuel supply |
+| AE Box Magazine | Caliber/layout-based ammunition box with a native magazine module |
 
 Editable tanks appear under **FUS**. Spring Bearing, Spring Damper and Linear Servo appear under **JOINT**. Use the normal part catalog for the other devices.
 
 Additional turbine nozzles, procedural wing devices and piston-engine layouts are choices in the corresponding **stock part editors**, not extra placeable folders. See [Engines and Nozzles](Engines-and-Nozzles) and [Wing Devices](Wing-Devices).
+
+AE Missile RCS and AE Box Magazine appear under **WEP**. The new magazine and stock weapon controls are explained in [Weapons and Magazines](Weapons-and-Magazines).

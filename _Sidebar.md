@@ -8,6 +8,7 @@
 - [Logic Processor](Logic-Processor)
 - [Sequence Controller](Sequence-Controller)
 - [Engines and Nozzles](Engines-and-Nozzles)
+- [Weapons and Magazines](Weapons-and-Magazines)
 - [Drivetrain](Drivetrain)
 - [Fuel and Tanks](Fuel-and-Tanks)
 - [Wing Devices](Wing-Devices)

@@ -98,3 +98,11 @@ Direct combinational cycles are rejected. Use Delay for feedback. Only graph bra
 Give each custom output axis one writer. Lower controller part ID wins conflicting shared Logic/Sequence/Stability native outputs. Stability Assist has priority on propulsion inputs it has taken over. Disabling a writer releases continuous input takeover; discrete commands such as gear or ignition can retain their last commanded state.
 
 Example: Input → Map → Output `Nozzle swivel`, then connect that custom axis to the nozzle's normal swivel input. Example: requested RPM and measured motor RPM → PID → native motor control, with appropriate units and output limits.
+
+## Missile selection telemetry
+
+Choose **Next missile core ID** on an **Input** node. It reports the next available missile selected by the native weapon system in the active weapon group. It is a **part ID**, not a zero-based launch counter; **-1** means no valid next missile. It is read-only and cannot select or launch a missile by itself. Use a Compare node if you want to enable a specific branch for a known ID. IDs may change when the aircraft is rebuilt or parts are renumbered.
+
+## Editor visibility
+
+Version 0.11.12 draws connections as curved wires with cached geometry. Unselected nodes have a stronger fill/border, while selection uses a brighter fill and border. These changes affect presentation; saved graph connections, gate limits and evaluation timing are unchanged.
