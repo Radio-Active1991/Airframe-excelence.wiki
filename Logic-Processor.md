@@ -24,6 +24,7 @@ Each box permits **15 processing gates**, plus **64 input nodes** and **3 output
 | Select / Clamp / Map | Choose a value, limit it, or map a bounded range |
 | PID | Setpoint/measurement control, enable/reset, output limits, filtered derivative and anti-windup |
 | Smoothing | Maximum signal change in units/second; configurable initial output |
+| Blinker | Repeating 0/1 output with adjustable frequency and duty cycle |
 | Equation | Editable four-input formula, functions and simulation-time variables |
 | Delay | Previous evaluation's value; explicit feedback break |
 | Timer / Toggle / Latch | On-delay, rising-edge toggle and set/reset memory |
@@ -73,6 +74,16 @@ Formulas are limited to **512 characters**, **128 compiled instructions** and **
 
 Smoothing and Equation each count as **one processing gate**. The 15/64/3 limits are unchanged. Older saved graphs retain their IDs and defaults. A graph using either new gate requires **0.11.11 or newer**. Remember to **Apply graph and save the aircraft** after editing.
 
+## Blinker
+
+Connect a signal to **Enable**. The output starts its high phase when Enable rises above the node's threshold. Disabling it sets the output to 0 and resets the cycle.
+
+- **Frequency Hz** ranges from **0.01 to 100** and defaults to **1**.
+- **Duty cycle %** ranges from **0 to 100** and defaults to **50**. It sets the portion of each cycle spent at 1.
+- The processor samples through its **Update Hz**. Choose a rate that can sample both phases, particularly for fast blinking or a short duty cycle.
+
+Blinker counts as one of the 15 processing gates. Connect it to a **Flares** output to send one release pulse at the start of each high phase. To stop a burst on a timer, route the timer back to the circuit that enables the blinker. [Radar, RWR and Flare Outputs](Radar-RWR-and-Flare-Outputs)
+
 ## Direct flight-control outputs
 
 Output nodes can select **Pitch, Roll, Yaw, Pitch Trim, Roll Trim, Yaw Trim and Throttle**. Attitude/trim values use **-1 to 1**; Throttle uses **0 to 1**. These nodes count toward the same three-output limit. Read-only telemetry remains input-only.
@@ -98,6 +109,10 @@ Direct combinational cycles are rejected. Use Delay for feedback. Only graph bra
 Give each custom output axis one writer. Lower controller part ID wins conflicting shared Logic/Sequence/Stability native outputs. Stability Assist has priority on propulsion inputs it has taken over. Disabling a writer releases continuous input takeover; discrete commands such as gear or ignition can retain their last commanded state.
 
 Example: Input → Map → Output `Nozzle swivel`, then connect that custom axis to the nozzle's normal swivel input. Example: requested RPM and measured motor RPM → PID → native motor control, with appropriate units and output limits.
+
+## Radar and RWR telemetry
+
+The input picker exposes the aircraft's native radar mode and STT lock, plus separate radar detection, lock warning and missile approach warning inputs. Radar and RWR values are read-only. The Flare choices are in the output picker. [Signal meanings and wiring example](Radar-RWR-and-Flare-Outputs)
 
 ## Missile selection telemetry
 

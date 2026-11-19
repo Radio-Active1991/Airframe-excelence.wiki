@@ -15,7 +15,7 @@
 
    `%USERPROFILE%\AppData\LocalLow\Stonext Games\Flyout\Mods\Parts`
 
-5. Start Flyout and check the log for **Airframe Excelence 0.11.12**.
+5. Start Flyout and check the log for **Airframe Excelence 0.11.13**.
 
 Do not copy the package's `Parts` directory into the game's `Mods` directory. The DLL/textures and the part folders have different destinations.
 

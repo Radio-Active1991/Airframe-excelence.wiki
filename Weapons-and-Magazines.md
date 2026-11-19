@@ -48,3 +48,7 @@ The delay uses simulation time, so pause does not count down. Native Gatling spo
 ## Missiles
 
 See [Engines and Nozzles](Engines-and-Nozzles) for liquid-rocket Missile Core integration and the new RCS ring. [Logic Processor](Logic-Processor) documents the read-only **Next missile core ID** input.
+
+## Flare dispensers
+
+The Logic and Sequence controllers can send individual in-game pulses to all native dispensers or to a selected part. [Radar, RWR and Flare Outputs](Radar-RWR-and-Flare-Outputs)

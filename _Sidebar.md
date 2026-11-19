@@ -7,6 +7,7 @@
 - [VTOL Transition](VTOL-Transition)
 - [Logic Processor](Logic-Processor)
 - [Sequence Controller](Sequence-Controller)
+- [Radar, RWR and Flare Outputs](Radar-RWR-and-Flare-Outputs)
 - [Engines and Nozzles](Engines-and-Nozzles)
 - [Weapons and Magazines](Weapons-and-Magazines)
 - [Drivetrain](Drivetrain)

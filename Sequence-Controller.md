@@ -15,9 +15,14 @@ The independent **Hold ON outputs after completion** and **Hold OFF outputs afte
 
 A zero-wait final command still executes once. Release leaves its last value in place; it does not reset the axis, undo an engine switch or restore an earlier gear. Status shows **HOLD** or **RELEASED**. A trigger held high does not repeatedly retrigger a completed sequence.
 
+## Radar and RWR triggers
+
+Select a read-only radar, RWR or missile approach input in the trigger picker. A threshold of **0.5** works for the binary warning and exact-mode choices. [Input values and countermeasure setup](Radar-RWR-and-Flare-Outputs)
+
 ## Outputs
 
 - Custom aircraft axes.
+- **Flares / All dispensers** or a single launcher. A step at **1** sends one pulse when the step runs. Use a wait before the next pulse step to control spacing. [Flare outputs](Radar-RWR-and-Flare-Outputs)
 - Supported stock commands: trims, landing gear, wheel/parking brakes, airbrake, throttle and flap setting.
 - Per-turbine commands shown by part ID and engine name:
 

@@ -2,7 +2,7 @@
 
 Airframe Excelence expands Flyout with configurable aircraft systems, propulsion parts, wing devices and graphical controllers. This is the successor name of **Flyout Systems**.
 
-**Current version: 0.11.12** · Built against **Flyout 0.2504**, **MelonLoader 0.7.1 Open-Beta**, Windows x64 / .NET 6.
+**Current version: 0.11.13** · Built against **Flyout 0.2504**, **MelonLoader 0.7.1 Open-Beta**, Windows x64 / .NET 6.
 
 Start with [Installation](Installation), then the [Parts catalog](Parts). Download the ready-to-install package from [Releases](https://github.com/Radio-Active1991/Airframe-excelence/releases).
 
@@ -19,7 +19,7 @@ Start with [Installation](Installation), then the [Parts catalog](Parts). Downlo
 | Flaps, slots and dive brakes | [Wing Devices](Wing-Devices) |
 | Spring joints and linear actuation | [Joints and Servos](Joints-and-Servos) |
 
-**New in 0.11.12:** Missile RCS, liquid-rocket Missile Core integration, energy-aware rocket fuel use, Box Magazine, extended gun ranges/start delay, curved logic wires and additional idle/CVT optimizations. See [Release notes](Release-Notes).
+**New in 0.11.13** · Shared radar and RWR inputs, the Blinker gate and pulse outputs for all or individual flare dispensers. [Radar, RWR and Flare Outputs](Radar-RWR-and-Flare-Outputs)
 
 Use [Troubleshooting](Troubleshooting) for setup problems. Aircraft-specific tuning is still required; the controller cannot create missing thrust, airflow or control authority.
 
