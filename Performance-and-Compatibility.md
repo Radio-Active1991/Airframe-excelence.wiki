@@ -1,6 +1,8 @@
 # Performance and compatibility
 
-The release is built against **Flyout 0.2504 / MelonLoader 0.7.1 Open-Beta**. Later game updates can change native fields or methods and require a matching mod update.
+The release is built against **Flyout 0.2504 / MelonLoader 0.7.3 Open-Beta**. Later game updates can change native fields or methods and require a matching mod update.
+
+Surface textures load when first used. Material groups share the cached textures for each finish, and the mod applies them through Flyout's material update events.
 
 Controller update rates are configurable. Start with the default rate and increase it only when the controlled system needs faster response. Multiple boxes and expensive graphs still add work; there is no universal FPS guarantee.
 

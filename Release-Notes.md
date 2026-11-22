@@ -1,5 +1,13 @@
 # Release notes
 
+## 0.11.14 — Surface finishes and installer support
+
+- Added nine finishes to Flyout's **Material Type** menu for wings and editable fuselages. Finish selections are saved per material group.
+- Perforated metal uses Flyout's Mesh shader with see-through round holes. Perforated metal and tread plate selections from the test builds are supported when loading a saved craft.
+- The runtime ZIP includes `flyout-mod.json` for Flyout Mod Installer.
+
+[Surface Finishes](Surface-Finishes) · [Installation](Installation)
+
 ## 0.11.13 — Radar inputs, Blinker and flare outputs
 
 - Added read-only **RWR radar detection**, **RWR lock warning**, **missile approach warning**, **own radar mode** and **STT target lock** inputs to both controllers. Individual mode inputs let sequences trigger on one exact mode.

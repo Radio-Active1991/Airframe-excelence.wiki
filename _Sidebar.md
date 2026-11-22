@@ -13,6 +13,7 @@
 - [Drivetrain](Drivetrain)
 - [Fuel and Tanks](Fuel-and-Tanks)
 - [Wing Devices](Wing-Devices)
+- [Surface Finishes](Surface-Finishes)
 - [Joints and Servos](Joints-and-Servos)
 - [Troubleshooting](Troubleshooting)
 - [Performance and Compatibility](Performance-and-Compatibility)
