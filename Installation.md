@@ -6,14 +6,7 @@
 - The release was built against **Flyout 0.2504** and tested with **MelonLoader 0.7.3 Open-Beta / .NET 6**.
 - Install MelonLoader separately using its official instructions: https://melonwiki.xyz/ . Flyout and MelonLoader are not included.
 
-## Install with Flyout Mod Installer
-
-1. Close Flyout and download **Airframe-Excelence-0.11.14.zip** from [Releases](https://github.com/Radio-Active1991/Airframe-excelence/releases/latest).
-2. Open the complete ZIP using **Open ZIP...** in Flyout Mod Installer.
-3. Confirm the game and Flyout user folders, then choose **Install / Update**. The included `flyout-mod.json` maps `Mods` into the game's `Mods` folder and `Parts` into the user's `Mods/Parts` folder.
-4. Start Flyout and look for **Airframe Excelence 0.11.14** in the log.
-
-## Install manually
+## Install the release package
 
 1. Close Flyout.
 2. Download **Airframe-Excelence-X.XX.XX.zip** from the [release page](https://github.com/Radio-Active1991/Airframe-excelence/releases).

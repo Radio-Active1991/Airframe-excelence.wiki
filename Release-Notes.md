@@ -1,10 +1,9 @@
 # Release notes
 
-## 0.11.14 — Surface finishes and installer support
+## 0.11.14 — Surface finishes
 
 - Added nine finishes to Flyout's **Material Type** menu for wings and editable fuselages. Finish selections are saved per material group.
 - Perforated metal uses Flyout's Mesh shader with see-through round holes. Perforated metal and tread plate selections from the test builds are supported when loading a saved craft.
-- The runtime ZIP includes `flyout-mod.json` for Flyout Mod Installer.
 
 [Surface Finishes](Surface-Finishes) · [Installation](Installation)
 

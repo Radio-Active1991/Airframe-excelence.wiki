@@ -20,7 +20,7 @@ Start with [Installation](Installation), then the [Parts catalog](Parts). Downlo
 | Metal, upholstery and flooring finishes | [Surface Finishes](Surface-Finishes) |
 | Spring joints and linear actuation | [Joints and Servos](Joints-and-Servos) |
 
-**New in 0.11.14** · Nine surface finishes in the stock Material Type list, including see-through perforated metal. The runtime ZIP opens directly in Flyout Mod Installer. [Release Notes](Release-Notes)
+**New in 0.11.14** · Nine surface finishes in the stock Material Type list, including see-through perforated metal. [Release Notes](Release-Notes)
 
 Use [Troubleshooting](Troubleshooting) for setup problems. Aircraft-specific tuning is still required; the controller cannot create missing thrust, airflow or control authority.
 
