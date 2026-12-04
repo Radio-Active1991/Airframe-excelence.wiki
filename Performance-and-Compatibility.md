@@ -12,6 +12,22 @@ Keep only one version of the combined DLL installed. Stock input mirror controls
 
 Back up important aircraft before testing updates. Resource paths and saved settings from Flyout Systems are intentionally retained. `FlyoutSystems` inside a texture path or an `FS` part name is a compatibility identifier, not evidence that the old DLL should stay installed.
 
+## Changes in 0.11.15–0.11.17
+
+The following controlled offline comparisons use production code from the earlier and later game-mod builds with a simulated native boundary.
+
+| Scenario | Earlier | Optimized |
+|---|---:|---:|
+| Paint-group setup calls, 10,000 editor updates with the same nozzle and finish | 50,000 | 0 |
+| Bleed-nozzle input setup calls, two nozzles and 1,000 physics steps | 3,000 | 0 |
+| Custom-axis list accesses, 10,000 read/write pairs and 35 axes | 1,460,000 | 20,000 |
+| Native craft array reads, 21 buoyancy-marker updates with 1,000 parts | 21,000 | 1,000 |
+| Part-root reads, eight filling lift cells and four storage tanks | 29 | 13 |
+| Atmosphere reads for gas transfer and buoyancy in the same step | 16 | 8 |
+| Craft-root reads across three phases with two logic processors | 18 | 3 |
+
+The airship uses a cached craft membership list while marker positions and fill remain current. Gas transfer reuses storage selection and same-step atmosphere data while preserving supply order. GPS vector calculations and Logic Processor passes reuse intermediates. No matched in-game FPS or 1% low measurement is available for this release. These counters describe the tested code paths; complete game performance depends on the scene, craft and other installed mods.
+
 ## Changes in 0.11.12
 
 | Area | Avoidable work | Change |

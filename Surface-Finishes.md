@@ -22,4 +22,4 @@ Airframe Excelence adds nine finishes to Flyout's stock **Material Type** menu f
 
 Flyout saves the finish separately for each material group. Older test-build selections for tread plate and perforated metal load in the release version.
 
-If the finishes are missing, check that you selected a wing or editable fuselage and that Flyout loaded Airframe Excelence 0.11.14. If a finish appears smooth, check **Detail Strength** and **Detail Tiling**. The install package includes the surface texture files. [Installation](Installation)
+If the finishes are missing, check that you selected a wing or editable fuselage and that Flyout loaded Airframe Excelence 0.11.17 or later. If a finish appears smooth, check **Detail Strength** and **Detail Tiling**. The install package includes the surface texture files. [Installation](Installation)

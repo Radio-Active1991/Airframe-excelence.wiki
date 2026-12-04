@@ -97,3 +97,9 @@ Open an [issue](https://github.com/Radio-Active1991/Airframe-excelence/issues) r
 | Bleed nozzle has no supply after updating | Custom bleed devices now use air system 0; check the turbine's extraction and routing to that system |
 
 See [Weapons and Magazines](Weapons-and-Magazines) for limits, counter compatibility and firing-position behavior.
+
+## Airship settles below the desired altitude
+
+Check the actual in-flight gas fill, pressure, gas mass, buoyancy and flow in the lift cell info windows. When a cell is already full, increasing the fill command has no further volume available. At greater altitude the ambient air density falls, so the same envelope supports less weight. Check total craft mass including gas stored in pressure tanks, and use the green center-of-buoyancy marker to compare the lift position with the center of mass in the hangar.
+
+For a controlled comparison in Flyout, use a steady craft, set the signed lift gas command to zero once the cells have the desired fill, and watch the height. Gas supply must match the selected gas and be connected to the active craft. See [Airships and Gas Systems](Airships-and-Gas-Systems).

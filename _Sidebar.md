@@ -12,6 +12,7 @@
 - [Weapons and Magazines](Weapons-and-Magazines)
 - [Drivetrain](Drivetrain)
 - [Fuel and Tanks](Fuel-and-Tanks)
+- [Airships and Gas Systems](Airships-and-Gas-Systems)
 - [Wing Devices](Wing-Devices)
 - [Surface Finishes](Surface-Finishes)
 - [Joints and Servos](Joints-and-Servos)

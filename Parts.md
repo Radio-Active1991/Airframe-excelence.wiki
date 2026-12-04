@@ -1,6 +1,6 @@
 # Parts catalog
 
-The package contains **23 placeable parts**. Some names retain their older prefix for aircraft compatibility.
+The package contains **29 placeable parts**. Some names retain their older prefix for aircraft compatibility.
 
 | In-game name / folder | Purpose |
 |---|---|
@@ -20,6 +20,12 @@ The package contains **23 placeable parts**. Some names retain their older prefi
 | FS Editable Tank 16 | Editable stock-derived tank |
 | FS Editable Tank 32 | Higher-resolution editable tank |
 | FS Editable Tank 64 | Higher-resolution editable tank |
+| AE Editable Lift Cell | 16-point editable gas envelope |
+| AE Editable Lift Cell 32 | 32-point editable gas envelope |
+| AE Editable Lift Cell 64 | 64-point editable gas envelope |
+| AE Pressure Gas Tank | 16-point compressed-gas storage |
+| AE Pressure Gas Tank 32 | 32-point compressed-gas storage |
+| AE Pressure Gas Tank 64 | 64-point compressed-gas storage |
 | FS Spring Bearing | Spring/damper rotary joint |
 | FS Spring Damper | Linear spring and damper |
 | FS Linear Servo | Powered linear joint |
@@ -28,7 +34,7 @@ The package contains **23 placeable parts**. Some names retain their older prefi
 | AE Missile RCS | Round guided-missile RCS ring with selectable fuel supply |
 | AE Box Magazine | Caliber/layout-based ammunition box with a native magazine module |
 
-Editable tanks appear under **FUS**. Spring Bearing, Spring Damper and Linear Servo appear under **JOINT**. Use the normal part catalog for the other devices.
+Editable fuel tanks, lift cells and gas tanks appear under **FUS**. See [Airships and Gas Systems](Airships-and-Gas-Systems) for the illustrated hull catalog. Spring Bearing, Spring Damper and Linear Servo appear under **JOINT**. Use the normal part catalog for the other devices.
 
 Additional turbine nozzles, procedural wing devices and piston-engine layouts are choices in the corresponding **stock part editors**, not extra placeable folders. See [Engines and Nozzles](Engines-and-Nozzles) and [Wing Devices](Wing-Devices).
 

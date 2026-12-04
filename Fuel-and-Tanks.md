@@ -9,3 +9,5 @@ The **FS Editable Tank 16/32/64** parts use stock-derived editable fuselage geom
 Editable tanks are under **FUS**. They remain paintable and retain their original part identities. Rocket/RCS engines draw only from eligible open tanks in the selected system; merely placing a tank nearby is not a valid connection.
 
 Save the aircraft after configuring systems and compare filled mass with the mass used by the hover tuning helper.
+
+For buoyant aircraft, the separate editable **Lift Cell** and **Pressure Gas Tank** parts are described in [Airships and Gas Systems](Airships-and-Gas-Systems). They use atmospheric gas settings and a signed valve input.

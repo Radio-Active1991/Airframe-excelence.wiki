@@ -5,7 +5,7 @@ Place **FS Logic Processor**, select **Open logic editor**, and enable the box. 
 ## Build and save a graph
 
 1. Click a gate to add it. Select/drag its header to arrange it.
-2. Click a source **OUT**, then a destination input. A source can feed several inputs.
+2. Click a source **OUT** (or a named result port for a multi-result gate), then a destination input. A source can feed several inputs.
 3. Right-click an input or use **Disconnect** to remove a wire. An unwired input uses its local value.
 4. Select Input/Output nodes and choose their axis or device signal. Create custom axes in the aircraft's normal axis editor first.
 5. Use middle/right drag to pan and the wheel to zoom. **Reset view** restores the view.
@@ -26,6 +26,8 @@ Each box permits **15 processing gates**, plus **64 input nodes** and **3 output
 | Smoothing | Maximum signal change in units/second; configurable initial output |
 | Blinker | Repeating 0/1 output with adjustable frequency and duty cycle |
 | Equation | Editable four-input formula, functions and simulation-time variables |
+| 3D vector math | Vector arithmetic, scalar products, normalization and local GPS displacement |
+| GPS route | Local coordinate and distance/bearing/elevation conversion |
 | Delay | Previous evaluation's value; explicit feedback break |
 | Timer / Toggle / Latch | On-delay, rising-edge toggle and set/reset memory |
 
@@ -99,6 +101,23 @@ Choose device signals for turbine thrust/spool/shaft power/bleed data, electric 
 Supported outputs include existing throttle/vector/collective inputs, bleed-air enable/extraction and nozzle flow, engine fuel/ignition/starter/idle commands, gear index, clutch and supported CVT/Motor Gearbox ratio commands. A shaft-only fan does not gain an invented throttle input; control its actual driving motor.
 
 **Stock Gear index is zero-based:** 0 selects the first existing ratio, 1 the second. The ratio list and final drive are not rewritten.
+
+## Read engine and gas measurements
+
+Use **Input → Choose axis …** and select a signal for the installed device. Available turbine signals include station temperatures and pressures, bleed/bypass measurements and spool/power-turbine RPM. Piston engines expose cylinder and gas temperatures, pressure measurements and engine RPM. Drive, propeller, rotor and fan RPM signals appear when the corresponding part supports them. Some native piston readings retain the game's native units, as stated in their labels. These measurements are read-only.
+
+The gas devices expose **Gas fill %**, **Gas pressure bar abs** and **Gas mass kg**. A lift cell's signed **Lift gas flow** actuator can be controlled separately. See [Airships and Gas Systems](Airships-and-Gas-Systems).
+
+## Local navigation and vectors
+
+Choose **GPS latitude deg**, **GPS longitude deg** and **GPS altitude ASL m** as inputs. Latitude and longitude are signed decimal degrees, and height is metres above sea level. The GPS values are sampled from the simulated aircraft position.
+
+- **3D vector math** supports Add, Subtract, Dot, Cross, Length, Normalize and GPS Displacement. Scalar operations have one result. Vector operations expose three labelled results. GPS Displacement returns local east, north and up components in metres.
+- **GPS route** changes between **Coordinates → Route** and **Offset → Coordinates**. The first returns DIST (metres), BRG (degrees) and ELEV (degrees). The second returns LAT, LON and ALT from the supplied origin and offset.
+- The checkbox **Use current GPS as A** supplies the current simulated aircraft coordinates for the origin. Otherwise connect coordinates or enter local values. In the vector gate, enabling that checkbox selects GPS Displacement.
+- For a horizontal offset set elevation to zero. Bearing is 0 degrees north and 90 degrees east. The local projection is intended for short distances. At invalid coordinates, zero-length normalization or undefined angles, the affected values are invalid.
+
+Connect a specific labelled result port to each downstream input. Multi-result gates count as one processing gate, and the box still supports up to three aircraft output nodes.
 
 ## Scheduling and ownership
 

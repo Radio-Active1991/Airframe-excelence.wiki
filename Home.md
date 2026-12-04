@@ -2,7 +2,7 @@
 
 Airframe Excelence expands Flyout with configurable aircraft systems, propulsion parts, wing devices and graphical controllers. This is the successor name of **Flyout Systems**.
 
-**Current version: 0.11.14** · Built against **Flyout 0.2504**, **MelonLoader 0.7.3 Open-Beta**, Windows x64 / .NET 6.
+**Current version: 0.11.17** · Built against **Flyout 0.2504**, **MelonLoader 0.7.3 Open-Beta**, Windows x64 / .NET 6.
 
 Start with [Installation](Installation), then the [Parts catalog](Parts). Download the ready-to-install package from [Releases](https://github.com/Radio-Active1991/Airframe-excelence/releases).
 
@@ -16,11 +16,12 @@ Start with [Installation](Installation), then the [Parts catalog](Parts). Downlo
 | Guns and procedural ammunition boxes | [Weapons and Magazines](Weapons-and-Magazines) |
 | Coupled motors and automatic gearing | [Drivetrain](Drivetrain) |
 | Fuel transfer and editable tanks | [Fuel and Tanks](Fuel-and-Tanks) |
+| Airships, adjustable gas buoyancy and pressure reserves | [Airships and Gas Systems](Airships-and-Gas-Systems) |
 | Flaps, slots and dive brakes | [Wing Devices](Wing-Devices) |
 | Metal, upholstery and flooring finishes | [Surface Finishes](Surface-Finishes) |
 | Spring joints and linear actuation | [Joints and Servos](Joints-and-Servos) |
 
-**New in 0.11.14** · Nine surface finishes in the stock Material Type list, including see-through perforated metal. [Release Notes](Release-Notes)
+**New in 0.11.17** · Airship hulls and gas systems, GPS and vector gates, expanded engine telemetry, piston benchmark cooling and performance improvements. [Release Notes](Release-Notes)
 
 Use [Troubleshooting](Troubleshooting) for setup problems. Aircraft-specific tuning is still required; the controller cannot create missing thrust, airflow or control authority.
 

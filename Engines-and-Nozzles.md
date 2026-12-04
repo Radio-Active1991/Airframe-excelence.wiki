@@ -59,3 +59,7 @@ Boxer uses opposing horizontal pairs of stock radial cylinders. Aligned radial r
 Save/load, duplication and mirrored parts retain the selected layout. Existing part/resource paths remain compatible with Flyout Systems aircraft.
 
 Version 0.11.10 repairs piston-case mesh loss that could appear during a test drive and persist after returning to the editor, even on newly created engines. Case recovery retains normal stock engine solving.
+
+### Cooling and benchmark
+
+For Boxer and aligned radial layouts, version 0.11.17 synchronizes the chosen air/liquid cylinder cooling mode with the native engine solver before a hangar benchmark. The game continues to simulate the normal cooling processes in flight. Check the actual radiator, coolant and engine temperature in the craft. Read-only piston temperature and RPM signals are available to the [Logic Processor](Logic-Processor).
