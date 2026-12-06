@@ -12,7 +12,13 @@ The AV8-style front nozzle swivels on its native 0–100 input. Mounted orientat
 
 ## Native turbine nozzle choices
 
-Additional nozzles are selected through the stock turbine/nozzle editor. Configure their normal native inputs and check the visible direction before connecting an automatic controller. Avoid two controllers writing the same swivel input.
+Version 0.11.18 introduces **19 game nozzle designs** in the base Propulsion module and two optional packs. See the [Nozzle design catalog](Modules-and-Add-ons#nozzle-design-catalog) for their names and dependencies. Additional nozzles are selected through the stock turbine/nozzle editor.
+
+The visual models have individual materials, animated openings and segmented inner display rings. Choose the previously available texture style, the authored design texture or **Custom Material**; the optional Surface Finishes add-on provides additional material choices. The Olympus and RB199 game models feature animated display buckets and stock-style exhaust graphics when the in-game reverser input is active. They remain stylized game artwork, not real engineering models.
+
+![Reverser game artwork](images/reverser-buckets-01118.png)
+
+If a selected addon is absent, its saved design reference remains available for restoration after reinstalling the pack.
 
 ## Liquid rocket and RCS
 

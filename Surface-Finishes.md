@@ -1,5 +1,7 @@
 # Surface Finishes
 
+Starting with 0.11.18, this is an optional [Surface Finishes add-on](Modules-and-Add-ons) requiring the Helper. Install it to enable the additional game materials; supported nozzle models also expose a Custom Material option.
+
 Airframe Excelence adds nine finishes to Flyout's stock **Material Type** menu for procedural wings and editable fuselages.
 
 1. Select a part in the editor and scroll to the desired material group.

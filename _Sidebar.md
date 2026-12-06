@@ -2,6 +2,8 @@
 
 - [Home](Home)
 - [Installation](Installation)
+- [Flyout Mod Manager](Flyout-Mod-Manager)
+- [Modules and Add-ons](Modules-and-Add-ons)
 - [Parts](Parts)
 - [Stability Assist](Stability-Assist)
 - [VTOL Transition](VTOL-Transition)

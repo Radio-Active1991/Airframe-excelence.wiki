@@ -1,6 +1,6 @@
 # Parts catalog
 
-The package contains **29 placeable parts**. Some names retain their older prefix for aircraft compatibility.
+The complete package contains **29 placeable parts**. They are distributed among the selectable [Modules and Add-ons](Modules-and-Add-ons); only installed modules appear in the catalog. Some names retain their older prefix for aircraft compatibility.
 
 | In-game name / folder | Purpose |
 |---|---|

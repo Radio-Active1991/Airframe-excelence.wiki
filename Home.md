@@ -2,9 +2,9 @@
 
 Airframe Excelence expands Flyout with configurable aircraft systems, propulsion parts, wing devices and graphical controllers. This is the successor name of **Flyout Systems**.
 
-**Current version: 0.11.17** · Built against **Flyout 0.2504**, **MelonLoader 0.7.3 Open-Beta**, Windows x64 / .NET 6.
+**Current version: 0.11.18** · Built against **Flyout 0.2504**, **MelonLoader 0.7.3 Open-Beta**, Windows x64 / .NET 6.
 
-Start with [Installation](Installation), then the [Parts catalog](Parts). Download the ready-to-install package from [Releases](https://github.com/Radio-Active1991/Airframe-excelence/releases).
+Start with [Installation](Installation) and [Flyout Mod Manager](Flyout-Mod-Manager), then choose among the [Modules and Add-ons](Modules-and-Add-ons) and [Parts catalog](Parts). Download the ready-to-install package from [Releases](https://github.com/Radio-Active1991/Airframe-excelence/releases).
 
 | What do you want to build? | Guide |
 |---|---|
@@ -21,10 +21,10 @@ Start with [Installation](Installation), then the [Parts catalog](Parts). Downlo
 | Metal, upholstery and flooring finishes | [Surface Finishes](Surface-Finishes) |
 | Spring joints and linear actuation | [Joints and Servos](Joints-and-Servos) |
 
-**New in 0.11.17** · Airship hulls and gas systems, GPS and vector gates, expanded engine telemetry, piston benchmark cooling and performance improvements. [Release Notes](Release-Notes)
+**New in 0.11.18** · Selectable modules, optional material and nozzle packs, individually authored nozzle artwork and improved gameplay display animations. [Release Notes](Release-Notes)
 
 Use [Troubleshooting](Troubleshooting) for setup problems. Aircraft-specific tuning is still required; the controller cannot create missing thrust, airflow or control authority.
 
-The main repository contains the finished `Parts` and `Mods` files plus project documentation. The matching GPL source is a separate asset on each release. See [License and Source](License-and-Source).
+The main repository contains the finished component folders with their `Parts`, `Mods`, `Modules` and `Nozzles` files plus project documentation. The matching GPL source is a separate asset on each release. See [License and Source](License-and-Source).
 
 Created by **Radio-Active1991**, with development, debugging and documentation assistance from **OpenAI ChatGPT / Codex**.

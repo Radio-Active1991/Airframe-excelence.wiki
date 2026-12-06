@@ -2,31 +2,39 @@
 
 ## Requirements
 
-- Windows x64 and a working Flyout installation.
-- The release was built against **Flyout 0.2504** and tested with **MelonLoader 0.7.3 Open-Beta / .NET 6**.
-- Install MelonLoader separately using its official instructions: https://melonwiki.xyz/ . Flyout and MelonLoader are not included.
+- Windows x64; tested with Flyout **0.2504** and MelonLoader **0.7.3 Open-Beta / .NET 6**.
+- Install MelonLoader separately from its [official instructions](https://melonwiki.xyz/). No game assets or game DLLs are included.
+- For the recommended Manager workflow, use [Flyout Mod Manager 2.1.0](Flyout-Mod-Manager) on Windows 10/11 with .NET Framework 4.8.
 
-## Install the release package
+## Recommended: install with Mod Manager
 
-1. Close Flyout.
-2. Download **Airframe-Excelence-X.XX.XX.zip** from the [release page](https://github.com/Radio-Active1991/Airframe-excelence/releases).
-3. Copy the contents of the package's **Mods** folder into the game's **Mods** folder, next to the MelonLoader installation.
-4. Copy the 29 folders inside the package's **Parts** folder into your Flyout mod-parts directory. The usual location is:
+1. Close Flyout. Download [the full runtime ZIP](https://github.com/Radio-Active1991/Airframe-excelence/releases/download/v0.11.18/Airframe-Excelence-0.11.18-Manager-2.1.zip).
+2. Choose the [portable Manager](https://github.com/Radio-Active1991/Airframe-excelence/releases/download/v0.11.18/Flyout-Mod-Manager-2.1.0-Portable.zip) or [setup edition](https://github.com/Radio-Active1991/Airframe-excelence/releases/download/v0.11.18/Flyout-Mod-Manager-2.1.0-Setup.exe). Run it, open the runtime ZIP and check both installation paths.
+3. Choose the [modules and add-ons](Modules-and-Add-ons) you want. The Helper is required. The nozzle packs require Propulsion; the Surface Finishes add-on requires the Helper.
+4. Confirm Install / Update. After the operation completes, start Flyout and check for **Airframe Excelence 0.11.18** in the log.
 
-   `%USERPROFILE%\AppData\LocalLow\Stonext Games\Flyout\Mods\Parts`
+## Updating older installations
 
-5. Start Flyout and check the log for **Airframe Excelence 0.11.17**.
+| Previous installation | Recommended migration |
+| --- | --- |
+| Modular 0.11.18-test.3 through test.11 | Open the full runtime ZIP directly in Manager 2.1. |
+| 0.11.17 or earlier, managed as one single package | Extract the **Helper-Migration** ZIP inside `Migration/` of the full runtime archive. Install it first, then install the full archive while Flyout is closed. |
+| 0.11.18-test.2 old modular layout | Use the regular **Migration** ZIP (not Helper-Migration) first; then the full archive. |
+| Manually installed / not tracked by the manager | Back up the old mod and identify/remove only its obsolete files before installing the new package; do not delete unrelated mods or aircraft. |
 
-Do not copy the package's `Parts` directory into the game's `Mods` directory. The DLL/textures and the part folders have different destinations.
+The migration step releases the old tracked ownership of files moved into optional components. Do not run both migration packages for the same update. Keep the legacy part names and texture paths for saved aircraft.
 
-## Updating from Flyout Systems
+## Manual installation
 
-Remove the previous **FlyoutSystems.dll** from the game's Mods directory before adding **AirframeExcelence.dll**. Do not load both DLLs together. Remove old standalone FuelLinks/BleedThrusters DLLs if they are still installed; those systems are already included.
+The [runtime ZIP](https://github.com/Radio-Active1991/Airframe-excelence/releases/download/v0.11.18/Airframe-Excelence-0.11.18-Manager-2.1.zip) contains separate component folders. Its `flyout-mod.json` is the authoritative mapping. Copy the **contents** of the relevant subfolders to these destinations:
 
-Keep `Mods/FlyoutSystems/Textures/`. This internal folder name is deliberately retained. Keep the legacy `FS ...`, `BT ...` and `Fuel Links ...` part-folder names as well: saved aircraft refer to those paths. New branding does not require rebuilding aircraft or rewiring their inputs.
+| Component subfolder | Destination |
+| --- | --- |
+| `Mods` | Flyout game folder / `Mods` |
+| `Modules` | Flyout game folder / `UserData/AirframeExcelence/Modules` |
+| `Nozzles` | Flyout game folder / `UserData/AirframeExcelence/Nozzles` |
+| `Parts` | `%USERPROFILE%/AppData/LocalLow/Stonext Games/Flyout/Mods/Parts` |
 
-Merge the supplied part folders and replace their matching files. Preserve unrelated mods. Catalog images live under each part's **Texture/icon.png**; copying only the DLL will not install missing part models or icons.
+Keep the Helper and dependencies. Do not install the old FlyoutSystems DLL or a monolithic copy alongside the new release. The manager is strongly recommended for managing upgrades and optional components; manual installs are not automatically tracked.
 
-## Which download?
-
-Use the named runtime ZIP, not GitHub's automatically generated source archive, for normal installation. The separate **Source** ZIP is for the GPL source and rebuild tools. It is not an extra game mod and should not be installed into the game's Mods folder.
+The matching [GPL source ZIP](https://github.com/Radio-Active1991/Airframe-excelence/releases/download/v0.11.18/Airframe-Excelence-0.11.18-Source.zip) is not the runtime package. See [License and Source](License-and-Source).

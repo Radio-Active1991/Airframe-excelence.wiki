@@ -4,9 +4,9 @@
 
 | Symptom | First checks |
 |---|---|
-| No parts or missing models | Install both destinations from [Installation](Installation); DLL goes into game Mods, Parts go into the user mod-parts folder |
+| No parts or missing models | Check selected modules and all folder mappings in [Installation](Installation); keep the Helper and dependencies |
 | Blank catalog images | Confirm `Texture/icon.png` inside the relevant part folder and restart Flyout |
-| Duplicate behavior/errors after updating | Keep only AirframeExcelence.dll; remove the previous FlyoutSystems.dll and obsolete standalone copies |
+| Duplicate behavior/errors after updating | Keep the new Helper and selected module DLLs; remove obsolete monolithic/standalone copies. Use the documented migration for older managed installs. |
 | No controller response | Enable the box, Apply its editor changes, save, then check activation and flight status |
 | Logic Evaluations stays unchanged | Check Enabled, valid graph, physics not paused, assigned input/output and update interval |
 | Saved device is missing | Refresh devices and reassign the intended part explicitly; identical left/right devices are not guessed |

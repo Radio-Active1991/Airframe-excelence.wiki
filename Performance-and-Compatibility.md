@@ -73,3 +73,7 @@ In an isolated six-device allocator benchmark, median solve time fell from **0.0
 In the author's **Test Vtol** setup, the reported **1% low rose from 17 FPS to 41 FPS** with the performance update included in 0.11.10. This is one user-reported setup, not a universal gain or an isolated attribution for each edit. Overlays can define 1% low differently.
 
 For comparisons, use the same warmed-up aircraft, camera/FOV, scene, assist mode and other mods. Keep Flyout in the foreground with simulation running. Pause/background frames and measurements during extra build/diagnostic work are different conditions. Whole-process FPS/GC counters alone cannot assign a cost to one mod.
+
+## 0.11.18 modular release
+
+The Helper loads the installed module files; optional add-ons contribute their own game assets. The accepted test.11 in-game display baseline was rebuilt as stable 0.11.18. Component profile and game-wrapper checks, graphical pose tests, dependency/migration fixture installs and deterministic source rebuilds passed. No new game-wide FPS measurement was performed.

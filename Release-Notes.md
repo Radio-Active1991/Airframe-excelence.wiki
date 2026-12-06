@@ -1,5 +1,14 @@
 # Release notes
 
+## 0.11.18 — Modular installation and nozzle graphics
+
+- Split the game mod into one Helper, ten modules and three optional add-ons (Surface Finishes, NATO Nozzles and Non-NATO Nozzles). Gearbox components share one module. All 29 catalog parts remain in the full installation.
+- Added individually authored nozzle meshes and materials, 90-degree and T-Bullhorn decorative exhaust models, improved openings, inner rings, swivel animations and texture selection. The base module retains three designs; optional packs provide sixteen more.
+- Revised Olympus and RB199 in-game bucket animation, visual closure and stock-effect reuse. Fixed the particle-wrapper compatibility issue and restored normal display when the reverse input is released.
+- Retained saved part paths and nozzle selection IDs. Missing pack choices temporarily resolve to stock nozzles and can return when the pack is restored.
+- Added Flyout Mod Manager 2.1.0 in portable and setup editions as separate downloads, with English installation and migration documentation.
+- User confirmed the test.11 gameplay display baseline in Flyout. Stable 0.11.18 uses that runtime source with release version metadata. Offline checks cover 20 component profiles, stock motor compatibility, 126 graphics poses, game-wrapper binding, installer migrations and deterministic matching source builds; no new whole-game FPS measurement.
+
 ## 0.11.17 — Airships, navigation and performance
 
 - Six editable airship hull parts in **FUS**: Lift Cell and Pressure Gas Tank with 16-, 32- and 64-point cross sections. All 29 catalog entries now include complete native preview paths.

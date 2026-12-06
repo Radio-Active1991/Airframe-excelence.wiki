@@ -4,10 +4,10 @@ Airframe Excelence is distributed under **GPL-3.0**. See [LICENSE](https://githu
 
 Each release provides two named downloads at the same [release page](https://github.com/Radio-Active1991/Airframe-excelence/releases):
 
-- **Airframe-Excelence-VERSION.zip:** finished runtime files for installation.
+- **Airframe-Excelence-VERSION-Manager-2.1.zip:** finished component runtime files for installation.
 - **Airframe-Excelence-VERSION-Source.zip:** the corresponding mod source, build scripts, tests and asset-generation tools, with a copy of the license.
 
-Use the source archive with the **same version** as the DLL you downloaded. The main repository intentionally presents the finished `Parts` and `Mods` files rather than the private development workspace. A binary-only repository layout does not remove the availability of its corresponding source.
+Use the source archive with the **same version** as the DLL you downloaded. The main repository intentionally presents the finished modular component folders rather than the private development workspace. A binary-only repository layout does not remove the availability of its corresponding source.
 
 The source build requires your own compatible Flyout installation and generated IL2CPP wrapper assemblies. The release does not redistribute Flyout, MelonLoader, native stock meshes or game DLLs. Those components remain under their respective owners' terms.
 
