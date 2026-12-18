@@ -12,13 +12,31 @@ The AV8-style front nozzle swivels on its native 0–100 input. Mounted orientat
 
 ## Native turbine nozzle choices
 
-Version 0.11.18 introduces **19 game nozzle designs** in the base Propulsion module and two optional packs. See the [Nozzle design catalog](Modules-and-Add-ons#nozzle-design-catalog) for their names and dependencies. Additional nozzles are selected through the stock turbine/nozzle editor.
+In the Manager, the **Propulsion** module is listed as **Turbines, Bleed, Hydraulics and Stability Assist**. Install it with **Helper** to get Flower, 90° Exhaust and T-Bullhorn Exhaust. The optional **NATO Nozzle Pack** adds seven designs and the **Non-NATO Nozzle Pack** adds nine. Find all 19 in the [nozzle design catalog](Modules-and-Add-ons#nozzle-design-catalog).
 
-The visual models have individual materials, animated openings and segmented inner display rings. Choose the previously available texture style, the authored design texture or **Custom Material**; the optional Surface Finishes add-on provides additional material choices. The Olympus and RB199 game models feature animated display buckets and stock-style exhaust graphics when the in-game reverser input is active. They remain stylized game artwork, not real engineering models.
+Select the turbine in the editor and choose a nozzle from its stock menu. Use **Classic Texture** for the original finish, **Engine-specific Texture** for the individual design or **Custom Material** to choose your own finish. The [Surface Finishes](Surface-Finishes) add-on provides additional materials.
 
-![Reverser game artwork](images/reverser-buckets-01118.png)
+An aircraft keeps its saved nozzle selection if a pack is temporarily disabled. Re-enable the pack to restore that design.
 
-If a selected addon is absent, its saved design reference remains available for restoration after reinstalling the pack.
+### TF30
+
+With the **NATO Nozzle Pack** enabled, select **TF30**. The outer panels now taper smoothly from the mounting ring to the lip as the opening changes. Inside the nozzle, the overlapping leaves end in thin folded edges.
+
+![TF30 in 0.11.18 and 0.11.19 at three opening settings](images/tf30-01119.png)
+
+[Watch the TF30 opening and closing](images/tf30-01119.gif)
+
+### Thrust reversers
+
+1. Enable **Propulsion** and **NATO Nozzle Pack** in the Manager.
+2. Select **RB199** or **Olympus** in the turbine editor.
+3. Assign **Thrust reverser** to a switch or axis. A value of **0** stows the buckets and **1** fully deploys them. You can preview the motion with the input offset. Return the offset to zero before testing the switch.
+
+The **RB199** uses paired arms to carry the buckets from above and below the housing to a closed position behind the nozzle. On the **Olympus 593**, the upper and lower buckets rotate on side pivots while the screw drives extend. The existing input also controls the exhaust effect. The 0.11.19 update changes the visible mechanism and keeps the previous thrust and fuel calculations.
+
+![RB199 swing arms and Olympus 593 drives during deployment and retraction](images/reversers-01119.gif)
+
+[Open the still comparison](images/reversers-01119.png). The previews on this page were rendered from the game models outside Flyout.
 
 ## Liquid rocket and RCS
 

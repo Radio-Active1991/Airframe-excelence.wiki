@@ -2,6 +2,14 @@
 
 The release is built against **Flyout 0.2504 / MelonLoader 0.7.3 Open-Beta**. Later game updates can change native fields or methods and require a matching mod update.
 
+## Nozzle update in 0.11.19
+
+The nozzle renderer computes the deformation weights when it loads a model. It can update the nozzle leaves and the reverser mechanism separately while the mounting hardware stays fixed. The same saved designs, controls and texture maps still work.
+
+Offline checks covered 20 module combinations, 1,010 reverser positions and 8,415 TF30 profile samples across nine openings. The twelve DLLs and nineteen meshes rebuilt byte for byte from the source archive. Five installation and upgrade paths passed with Manager 2.1.0. No new in-game frame rate or 1% low measurement was taken for this release.
+
+## General performance
+
 Surface textures load when first used. Material groups share the cached textures for each finish, and the mod applies them through Flyout's material update events.
 
 Controller update rates are configurable. Start with the default rate and increase it only when the controlled system needs faster response. Multiple boxes and expensive graphs still add work; there is no universal FPS guarantee.

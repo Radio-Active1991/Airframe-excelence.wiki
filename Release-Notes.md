@@ -1,5 +1,14 @@
 # Release notes
 
+## 0.11.19 — Nozzle profiles and animated reversers
+
+- The TF30 now tapers smoothly from the housing to the exit at every opening. The raised blocks and the step in its outer shell are gone.
+- Ten variable nozzles have individual outer panels and overlapping inner leaves with thin folded edges. The 90° and T-Bullhorn exhausts have slimmer outlet rims and smoother transitions.
+- On the RB199, paired arms carry the buckets behind the exit. On the Olympus 593, the pivots and extending screw drives move with the buckets. Both use the existing **Thrust reverser** input.
+- All 19 design IDs, 57 texture maps, 29 placeable parts and existing controls are retained. The changes affect the visuals. Thrust and fuel consumption are unchanged.
+
+Update the Helper, your selected modules and enabled add-ons together. An existing managed 0.11.18 installation can open the full 0.11.19 runtime ZIP directly. For the TF30 and both reversers, select **Turbines, Bleed, Hydraulics and Stability Assist** and **NATO Nozzle Pack**.
+
 ## 0.11.18 — Modular installation and nozzle graphics
 
 - Split the game mod into one Helper, ten modules and three optional add-ons (Surface Finishes, NATO Nozzles and Non-NATO Nozzles). Gearbox components share one module. All 29 catalog parts remain in the full installation.

@@ -1,6 +1,6 @@
 # Modules and add-ons
 
-Airframe Excelence 0.11.18 separates its finished game files into independently managed components. Install the Helper first, then the modules and optional add-ons you need. The full install includes 29 placeable parts.
+Airframe Excelence 0.11.19 separates its finished game files into independently managed components. Install the Helper first, then the modules and optional add-ons you need. The full install includes 29 placeable parts. The Manager lists **Propulsion** as **Turbines, Bleed, Hydraulics and Stability Assist**.
 
 | Component | Type | Requires | Content |
 | --- | --- | --- | --- |
@@ -33,8 +33,10 @@ Airframe Excelence 0.11.18 separates its finished game files into independently 
 | | | WS-10A |
 | | | WS-10G |
 
-These are named game-art options in Flyout's turbine menu, not new placeable part folders or real engineering models. Missing add-ons temporarily fall back to a stock nozzle; restoring the pack restores the saved mod design reference.
+Choose a design in Flyout's turbine editor. All 19 choices use the existing turbine part. If a nozzle pack is missing, the turbine temporarily uses a stock nozzle. Reinstalling the pack restores the saved selection.
 
-![Game nozzle preview](images/nozzle-catalog-01118.png)
+The preview shows the twelve designs revised in 0.11.19. Flower, EJ200, F-15, F-35B, R13-300, R15B-300 and RD-33 retain their previous models.
 
-See [Engines and Nozzles](Engines-and-Nozzles), [Installation](Installation), and [Flyout Mod Manager](Flyout-Mod-Manager).
+![The twelve revised nozzles in Airframe Excelence 0.11.19](images/nozzles-01119.png)
+
+See [Engines and Nozzles](Engines-and-Nozzles), [Installation](Installation) and [Flyout Mod Manager](Flyout-Mod-Manager).
