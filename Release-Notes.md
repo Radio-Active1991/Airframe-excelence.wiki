@@ -1,5 +1,13 @@
 # Release notes
 
+## 0.11.20 — Mechanical parts hotfix
+
+- **Linear Servo on a stock Hinge.** Fixed a startup issue that could detach the entire servo as soon as a flight or ground test began. Spring Bearings and Spring Dampers use the same corrected attachment check. Existing spring, damping and force settings are unchanged.
+- **Missing controls in the editor.** A failed paint or texture lookup no longer interrupts the mechanical controls. The Helper skips outdated or unreadable module files and continues loading compatible modules. If Mechanical Parts is missing or incompatible, selecting a joint now shows `MECHANICAL PARTS NOT LOADED` when the Helper is active.
+- **Manual installation.** The new full ZIP groups all modules and add-ons by destination. Copy the contents of `1-Game` and `2-LocalLow` to their respective folders. The separate Manager package still lets you select individual components.
+
+From 0.11.19 or either 0.11.20 test build, update the Helper, all installed modules and your add-ons together. Select **Mechanical Parts** for the three joints. No migration step is needed for these versions. See the [installation guide](https://github.com/Radio-Active1991/Airframe-excelence/wiki/Installation).
+
 ## 0.11.19 — Nozzle profiles and animated reversers
 
 - The TF30 now tapers smoothly from the housing to the exit at every opening. The raised blocks and the step in its outer shell are gone.

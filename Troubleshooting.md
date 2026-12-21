@@ -1,5 +1,16 @@
 # Troubleshooting
 
+## Missing mechanical controls
+
+A visible part model confirms that Flyout found the part files. The Helper and **Mechanical Parts** provide the controls.
+
+1. Select **FS Spring Bearing** or **FS Spring Damper**. If you see `MECHANICAL PARTS NOT LOADED`, the Helper is running but the joint module did not load.
+2. Check `MelonLoader\Latest.log` for `Airframe Excelence 0.11.20` and `Enabled module: Structures`. A line containing `[AE Install]` identifies a skipped file or a version mismatch.
+3. Close Flyout. In Manager 2.1.0, update the Helper, **Mechanical Parts** and your other selected components together. For a manual installation, [verify both destinations](Installation#check-the-destination-folders). Copying the part models alone leaves out the DLLs.
+4. Restart and check stiffness and damping again. The **Surface Finishes** add-on is optional. For missing shared textures, check `Mods\FlyoutSystems\Textures` in the game folder.
+
+If the controls work but a servo falls off a hinge at flight start, see [the ground test](Joints-and-Servos#linear-servo-on-a-stock-hinge).
+
 ## Installation and UI
 
 | Symptom | First checks |

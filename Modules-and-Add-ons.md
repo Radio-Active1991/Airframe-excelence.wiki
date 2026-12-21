@@ -1,6 +1,6 @@
 # Modules and add-ons
 
-Airframe Excelence 0.11.19 separates its finished game files into independently managed components. Install the Helper first, then the modules and optional add-ons you need. The full install includes 29 placeable parts. The Manager lists **Propulsion** as **Turbines, Bleed, Hydraulics and Stability Assist**.
+Airframe Excelence 0.11.20 separates its finished game files into independently managed components. Install the Helper first, then the modules and optional add-ons you need. The full install includes 29 placeable parts. The Manager lists **Propulsion** as **Turbines, Bleed, Hydraulics and Stability Assist**.
 
 | Component | Type | Requires | Content |
 | --- | --- | --- | --- |
@@ -13,11 +13,13 @@ Airframe Excelence 0.11.19 separates its finished game files into independently 
 | Guns | Module | Helper | Existing game-only gun and magazine features |
 | Blimps | Module | Helper | Lift cells and gas storage |
 | Fuel Tanks | Module | Helper | Editable tanks, pump and valve |
-| Structures | Module | Helper | Springs, dampers and servos |
+| Mechanical Parts (Structures) | Module | Helper | [Spring Bearing, Spring Damper and Linear Servo](Joints-and-Servos) |
 | Rockets | Module | Helper | Existing game-only rocket and RCS parts |
 | Surface Finishes | Add-on | Helper | Additional surface finishes |
 | NATO Nozzle Pack | Add-on | Propulsion | Seven cosmetic nozzle designs |
 | Non-NATO Nozzle Pack | Add-on | Propulsion | Nine cosmetic nozzle designs |
+
+The [manual ZIP](Installation#manual-installation) includes all 14 components. Keep the Helper and installed components at the same version. A skipped module is reported under `[AE Install]` in `MelonLoader/Latest.log`.
 
 ## Nozzle design catalog
 

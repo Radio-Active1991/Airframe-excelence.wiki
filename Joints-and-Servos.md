@@ -1,6 +1,6 @@
 # Joints and servos
 
-Find **FS Spring Bearing**, **FS Spring Damper**, and **FS Linear Servo** under **JOINT**.
+Enable **Mechanical Parts** in Flyout Mod Manager or use the [full manual ZIP](Installation#manual-installation). Find **FS Spring Bearing**, **FS Spring Damper**, and **FS Linear Servo** under **JOINT**.
 
 Attach the housing to a parent part and attach the moving assembly as children of the joint part. Its **local Z** is the bearing/rod axis. Verify the moving side in a small motion test before adding a large assembly. Save after changing attachments, limits or control assignments.
 
@@ -9,6 +9,14 @@ Attach the housing to a parent part and attach the moving assembly as children o
 | Spring Bearing | Rotary spring, rest angle, damping, torque limit and optional angular end stops |
 | Spring Damper | Linear spring, rest extension, damping, force limit and stroke |
 | Linear Servo | Extension input, target travel speed, stiffness, damping and force limit |
+
+## Linear Servo on a stock Hinge
+
+Version 0.11.20 fixes a case where the whole servo could separate from a stock Hinge at flight start. The servo now checks its own moving body even when Flyout still reports the parent body during startup. The same check applies to both spring parts.
+
+For a quick check, attach the housing to the moving side of a stock Hinge and start a ground test. Leave the controls neutral at first. The housing should remain attached. Move the hinge, then command a short extension. If the housing separates at startup, look for `[AE Joint]` in `MelonLoader/Latest.log`.
+
+If the model looks normal but the sliders are missing in the editor, [check the installation](Troubleshooting#missing-mechanical-controls) before changing any spring or force settings.
 
 ## Units and limits
 

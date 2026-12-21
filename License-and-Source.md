@@ -2,12 +2,13 @@
 
 Airframe Excelence is distributed under **GPL-3.0**. See [LICENSE](https://github.com/Radio-Active1991/Airframe-excelence/blob/main/LICENSE).
 
-Each release provides two named downloads at the same [release page](https://github.com/Radio-Active1991/Airframe-excelence/releases):
+The [0.11.20 release](https://github.com/Radio-Active1991/Airframe-excelence/releases/tag/v0.11.20) offers two ways to install the same mod and a separate archive for developers.
 
-- **Airframe-Excelence-VERSION-Manager-2.1.zip:** finished component runtime files for installation.
-- **Airframe-Excelence-VERSION-Source.zip:** the corresponding mod source, build scripts, tests and asset-generation tools, with a copy of the license.
+- [Manager package](https://github.com/Radio-Active1991/Airframe-excelence/releases/download/v0.11.20/Airframe-Excelence-0.11.20-Manager-2.1.zip) for selecting modules and add-ons in Flyout Mod Manager 2.1.0.
+- [Manual package](https://github.com/Radio-Active1991/Airframe-excelence/releases/download/v0.11.20/Airframe-Excelence-0.11.20-Manual.zip) for copying all modules and add-ons to the two Flyout folders.
+- [Matching source](https://github.com/Radio-Active1991/Airframe-excelence/releases/download/v0.11.20/Airframe-Excelence-0.11.20-Source.zip) with the mod code, build scripts, tests, asset tools and license.
 
-Use the source archive with the **same version** as the DLL you downloaded. The main repository intentionally presents the finished modular component folders rather than the private development workspace. A binary-only repository layout does not remove the availability of its corresponding source.
+Use the source ZIP matching the version of your installed DLLs. GitHub's automatic source archives contain the repository snapshot, which holds the finished components and documentation. Download the named **-Source.zip** asset to build the mod.
 
 The source build requires your own compatible Flyout installation and generated IL2CPP wrapper assemblies. The release does not redistribute Flyout, MelonLoader, native stock meshes or game DLLs. Those components remain under their respective owners' terms.
 
